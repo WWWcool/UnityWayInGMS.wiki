@@ -1,1 +1,6 @@
-Welcome to the UnityWayInGMS wiki!
+Добро пожаловать на русскоязычную Wiki проекта UnityWay!
+
+## Уроки по использованию библиотеки и ее компонентов:
+
+* Теоретические материалы
+  * [Описание ядра](https://github.com/WWWcool/GMS/wiki/) 
