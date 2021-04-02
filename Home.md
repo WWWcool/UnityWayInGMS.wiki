@@ -11,13 +11,13 @@
   * [Описание компонента UWDelegate](https://github.com/WWWcool/UnityWayInGMS/wiki/UWDelegate)
   * [Описание приложения UWPrefabBuilder](https://github.com/WWWcool/UnityWayInGMS/wiki/UWPrefabBuilder)
 * Описание включенных в репозиторий демо проектов
-  * [(Transform) Техническая демка]()
+  * [(Transform) Техническая демка](https://github.com/WWWcool/UnityWayInGMS/wiki/UWTransformTechnicalDemo)
 
 ![](https://github.com/WWWcool/UnityWayInGMSWiki/blob/main/Wiki/__uw_transform_demo_1.gif)
 
 ![](https://github.com/WWWcool/UnityWayInGMSWiki/blob/main/Wiki/__uw_transform_demo_2.gif)
 
-  * [(Transform) Сборка окна интерфейса]()
+  * [(Transform) Сборка окна интерфейса](https://github.com/WWWcool/UnityWayInGMS/wiki/UWTransformUIDemo)
 
 ![](https://github.com/WWWcool/UnityWayInGMSWiki/blob/main/Wiki/__uw_transform_demo_ui.gif)
   * [(UWPrefabBuilder) Техническая демка]()
