@@ -1,1 +1,1 @@
-* [Главная](https://github.com/WWWcool/UnityWayInGMS/wiki)
+* [Главная](https://github.com/WWWcool/UnityWayInGMS/wiki/%D0%92%D0%B8%D0%BA%D0%B8)
